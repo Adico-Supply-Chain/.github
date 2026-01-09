@@ -1,0 +1,3 @@
+# Adico Supply Chain
+"ADICO" is an integrated cross-border e-commerce B2C supply chain service provider that combines cross-border e-commerce procurement supply chains, logistics supply chains, and financial solution services. It is dedicated to helping B2C e-commerce clients swiftly enter the market by primarily offering inventory supply and management, fast logistics, and supply chain financing services. Through centralized procurement to reduce product costs, owning logistics services to control risks, and leveraging big data technology, it builds a professional and diversified logistics supply chain service system.
+
